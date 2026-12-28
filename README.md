@@ -24,6 +24,13 @@ Atualmente estou aprimorando meus conhecimentos em HTML, CSS, JavaScript, TypeSc
 
 ---
 
+### Projetos pessoais
+
+- [Grifa](https://github.com/PedroH135-ui/grifa-publico) — Planejamento de estudos e revisões
+- [Ofício](https://github.com/PedroH135-ui/oficio-publico) — Organização de candidaturas e versões do currículo
+- [Java Finance](https://github.com/PedroH135-ui/java-finance) — Controle de despesas e projeção de saldo
+- [ComunIA](https://github.com/PedroH135-ui/comunia) — Atendimento e eventos para comunidades religiosas
+
 ### 🤖 Linguagens e Tecnologias
 
 <img align="left" alt="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
